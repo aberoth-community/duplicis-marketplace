@@ -1,0 +1,14 @@
+{
+  "access": ["No sidebar icon"],
+  "intro": [
+    "When you make camp to log out, the game adds a dot to “Making camp” every second. Camp Timer replaces the dots with a readable count, such as “Making camp: 2 seconds have passed”, and when you finish it tells you how long it took: “Made camp in 3 seconds.”",
+    "The same works for “Planning your escape”. Nothing is sent to the server; only the text on your screen changes."
+  ],
+  "options": [
+    {
+      "name": "Show seconds remaining",
+      "default": "On",
+      "text": "When Map knows your area and that area’s camp time is known, counts down instead: “Making camp: 2 out of 3 seconds remaining”. Otherwise it shows the seconds that have passed."
+    }
+  ]
+}

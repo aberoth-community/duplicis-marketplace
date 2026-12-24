@@ -1,0 +1,23 @@
+{
+  "name": "@duplicis/plugin-aoe-visualizer",
+  "version": "1.0.0",
+  "description": "Draw an item's area of effect around your feet while you hover it in your inventory.",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "duplicis": ">=1.3.0"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "duplicis": {
+    "optional": true,
+    "displayName": "AoE Visualizer",
+    "guide": "./dist/guide.json"
+  },
+  "peerDependencies": {
+    "@duplicis/config": "workspace:*",
+    "@duplicis/core": "workspace:*",
+    "@duplicis/plugin-chat-system": "workspace:*",
+    "@duplicis/plugin-map": "workspace:*",
+    "@duplicis/plugin-settings": "workspace:*"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "access": ["Sidebar: orbit icon"],
+  "intro": [
+    "Predicts orb changes (glows, darks and returns to normal for each school of magic) and moon phases, and warns you before they happen.",
+    "Predictions come from a community prediction service and are not confirmed by the game."
+  ],
+  "sections": [
+    {
+      "title": "The sidebar list",
+      "list": [
+        "Shows upcoming events for the next seven days, grouped by date. **Show more** loads further ahead.",
+        "Filter by school, orb color, state (glow, dark, normal), moon phase and a date and time range, and sort earliest or latest first.",
+        "With several orbs selected, events matching any of them are shown. Tick **Require every selected orb** to show only times when they all change together.",
+        "**Refresh Predictions** fetches the latest data. If some of it could not be downloaded, a notice says the results may be incomplete.",
+        "Sidebar filters only affect the list. Which events you are warned about is set in these options."
+      ]
+    },
+    {
+      "title": "Warnings",
+      "paragraphs": [
+        "When you log in, you are told about the next matching event if it falls within your warning time, even if the first warning has already passed. Warnings missed while you were offline or your computer was asleep are not repeated."
+      ]
+    }
+  ],
+  "options": [
+    {
+      "name": "Show side window",
+      "default": "On",
+      "text": "Shows the sidebar button and list. Warnings keep working when it is off."
+    },
+    {
+      "name": "Notifications",
+      "default": "On",
+      "text": "The master switch for all advance warnings and the countdown.",
+      "options": [
+        {
+          "name": "Notification type",
+          "default": "Both",
+          "text": "Warnings as in-game text, a pop-up toast, or both."
+        },
+        {
+          "name": "First notification (minutes)",
+          "default": "10",
+          "text": "The first warning, this many minutes before an event (0–1440). 0 turns it off."
+        },
+        {
+          "name": "Second notification (minutes)",
+          "default": "1",
+          "text": "A second, later warning. 0 turns it off."
+        },
+        {
+          "name": "Countdown",
+          "default": "On",
+          "text": "Counts down each second just before the event, ending with “Predicted now.”"
+        },
+        {
+          "name": "Countdown length (seconds)",
+          "default": "5",
+          "text": "How many seconds the countdown lasts (1–60)."
+        }
+      ]
+    },
+    {
+      "name": "Use emoji images",
+      "default": "On",
+      "text": "Shows orb and moon pictures in the sidebar and pop-ups. Off shows school and phase names instead. In-game text always uses names."
+    },
+    {
+      "name": "Scroll Alerts",
+      "default": "On",
+      "text": "Warnings for orb changes. Below it, each of the eight schools and each state (glow, dark, normal) can be switched on or off."
+    },
+    {
+      "name": "Moon Alerts",
+      "default": "On",
+      "text": "Warnings for moon phases. Below it, each of the eight phases can be switched on or off."
+    }
+  ]
+}

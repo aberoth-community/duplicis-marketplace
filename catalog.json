@@ -36,6 +36,45 @@
       ]
     },
     {
+      "name": "@duplicis/plugin-aoe-visualizer",
+      "id": "plugin-aoe-visualizer",
+      "section": "duplicis",
+      "closedSource": true,
+      "version": "1.0.0",
+      "displayName": "AoE Visualizer",
+      "description": "Draw an item's area of effect around your feet while you hover it in your inventory.",
+      "minClient": "1.3.0",
+      "requires": [],
+      "source": "ed999568ed41a5fedbf18a3eaf94dff55c10bf261cef48bcc8029971d3f7d84e",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
+        },
+        {
+          "path": "dist/aoe-visualizer.css",
+          "size": 2006,
+          "sha256": "f701c14c83fa4e4df7af447115ebd6e5381405854a9381facd3d242eab9f1940"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 2192,
+          "sha256": "52845b72a76c07ccdd30a074098f90e1cfe80085a4b50c462020dab6843432d6"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 48520,
+          "sha256": "4f99968a17fa683c057bf5b6415c79415d30da3b84cca51ab3d57b435a36bf22"
+        },
+        {
+          "path": "package.json",
+          "size": 668,
+          "sha256": "f6036ad5548dff75be7ce74f1826d30396dc53e85a452debb2f365b9d5f4ca82"
+        }
+      ]
+    },
+    {
       "name": "@duplicis/plugin-auto-marker",
       "id": "plugin-auto-marker",
       "section": "duplicis",
@@ -66,6 +105,196 @@
           "path": "package.json",
           "size": 665,
           "sha256": "6363ef049e8f25a2c1f5733456e31a49aae6fb99b2f0837a0aef23b46ce49949"
+        }
+      ]
+    },
+    {
+      "name": "@duplicis/plugin-bank-vault-memory",
+      "id": "plugin-vault-memory",
+      "section": "duplicis",
+      "closedSource": true,
+      "version": "1.0.0",
+      "displayName": "vault memory",
+      "description": "Remember bank gold and private or guild vault inventories.",
+      "minClient": "1.3.0",
+      "requires": [],
+      "source": "138edfc42c8533125883d6571b334c4860466e72444300910f957754adcc900f",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 2386,
+          "sha256": "1ae062ff71199f965f0679b608a942ff0c10eb4157af8297629b005286376495"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 58921,
+          "sha256": "7d316aa8d3035fb6f79e49922bd9ce9495592aeb70cf27414f6beca5c8f2c575"
+        },
+        {
+          "path": "dist/vault.css",
+          "size": 1279,
+          "sha256": "1ecc045a71ba068f4b3852d70ecad460e980d913fecb6818db51be7f284f0a9c"
+        },
+        {
+          "path": "package.json",
+          "size": 581,
+          "sha256": "84362faef05663716221d21c5fbd86175577740df41ffd28f601c20f6e072839"
+        }
+      ]
+    },
+    {
+      "name": "@duplicis/plugin-camp-timer",
+      "id": "plugin-camp-timer",
+      "section": "duplicis",
+      "closedSource": true,
+      "version": "1.0.0",
+      "displayName": "camp timer",
+      "description": "Count seconds while making camp and report the total when you log out.",
+      "minClient": "1.3.0",
+      "requires": [],
+      "source": "212a88199114c4e2529ac5146f3429f3c8fc418a5f8898c699f35785bf8bc0e6",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 745,
+          "sha256": "8cde96e67d9b3da2b8c94494be83b7c6ab677ffed844f85385d38320a7178540"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 11545,
+          "sha256": "7146c3ee4f0bdcb93979a0621fe643b52b8baab3357f36866eb3001083966837"
+        },
+        {
+          "path": "package.json",
+          "size": 582,
+          "sha256": "bd587a8943cd154111397b0533e69abe43eb5b8b38453fe1c307aa9fa9024df4"
+        }
+      ]
+    },
+    {
+      "name": "@duplicis/plugin-champions",
+      "id": "plugin-champions",
+      "section": "duplicis",
+      "closedSource": true,
+      "version": "1.0.0",
+      "displayName": "champions",
+      "description": "Look up player ranks on the Aberoth Champions leaderboards.",
+      "minClient": "1.3.0",
+      "requires": [],
+      "source": "2c9ee312f5e6edc901e73216c0b058d0fc6a8d93746470a6aef0633dfa15069c",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
+        },
+        {
+          "path": "dist/champions.css",
+          "size": 2111,
+          "sha256": "1f4c9e4172580a2f0b63a9b68677b9916eeda9be0ac4f60fc38cac98e6d7738c"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 3878,
+          "sha256": "5022b493959b858dc7af028494a055bfb93ae290c44fab41aff4dd561be310cb"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 76890,
+          "sha256": "31d40f2a83f08ed69a9aa01b8a0532efac9de5e73025357e57aa89e1c7d52e12"
+        },
+        {
+          "path": "package.json",
+          "size": 571,
+          "sha256": "20c08d37cc229d090dee474e72ddfca87dff942b4f9aa5182a52c1b42d9e75b8"
+        }
+      ]
+    },
+    {
+      "name": "@duplicis/plugin-ephemeris",
+      "id": "plugin-ephemeris",
+      "section": "duplicis",
+      "closedSource": true,
+      "version": "1.0.0",
+      "displayName": "ephemeris",
+      "description": "Orb and moon predictions with advance notifications.",
+      "minClient": "1.3.0",
+      "requires": [],
+      "source": "933eeb06635faac30b1cdd58a37c5091f25e043931e8dc779fda3766d71eb323",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
+        },
+        {
+          "path": "dist/ephemeris.css",
+          "size": 15110,
+          "sha256": "921b170edf1b4060c80be71a9677abdd0b189d319462ec18247ffa98ada7e5de"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 3162,
+          "sha256": "3a01caa78454e1dec74ff7209cd92761afc251b1a7f5f9af2563204bbefb4cf4"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 126852,
+          "sha256": "e0720936034f7cf43bc33097f35dfba0f0d0ae46d5f291b5ee87e99fb76172c7"
+        },
+        {
+          "path": "package.json",
+          "size": 561,
+          "sha256": "ec5a7c5add790e190a5d889eccee8b9d3da33c90a9e3a50dd2cfefd0c4c04509"
+        }
+      ]
+    },
+    {
+      "name": "external-inventory",
+      "id": "plugin-external-inventory",
+      "section": "duplicis",
+      "closedSource": true,
+      "version": "1.0.0",
+      "displayName": "external inventory",
+      "description": "Equipment and stacked inventory in a Duplicis side window.",
+      "minClient": "1.3.0",
+      "requires": [],
+      "source": "94aec1d6258c6bb6ab1403edcd7eb73490c24c4e9dbbbabbc5d809446f328493",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 2259,
+          "sha256": "d7fbbb8f3f9a86e9e5e795ec96a08b788ee8b48054d66f17843ce57cdc38ef26"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 77709,
+          "sha256": "1b120f5a0834da86e0ed90abc6cb03f7d0f61bcbcf23b07ae97ed72aefa56a0d"
+        },
+        {
+          "path": "dist/inventory.css",
+          "size": 2851,
+          "sha256": "3f032cf1afc0b9bf95fa368fecafc32c9b045ef3c4c934b8292b87d5f1065077"
+        },
+        {
+          "path": "package.json",
+          "size": 611,
+          "sha256": "bc66754e083919009f341e2d6ef02bcd0e895acec15b49bdbb83c2b40c629acf"
         }
       ]
     }

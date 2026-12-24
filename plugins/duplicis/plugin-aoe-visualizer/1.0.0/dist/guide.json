@@ -1,0 +1,45 @@
+{
+  "access": ["Sidebar panel", "Needs Map"],
+  "intro": [
+    "Hover an item in your inventory and AoE Visualizer draws its area of effect as a circle around your character’s feet. It works with the game’s own inventory and with External Inventory’s sidebar.",
+    "It finds your feet through the Map plugin, so Map must be on."
+  ],
+  "sections": [
+    {
+      "title": "Areas of effect",
+      "list": [
+        "The sidebar lists the areas of effect it knows. **Healing Wind**, **Revealing Light**, **Harmony**, **Fear**, **Confusion**, **Fatigue** and **Aware** come with the plugin and already know their scrolls; you can change their color or turn them off.",
+        "Add your own with an item name, a radius in game pixels and a color. You can rename them, change their radius and color, turn them off without deleting them, or delete them."
+      ]
+    },
+    {
+      "title": "Teaching an entry its item",
+      "paragraphs": [
+        "The game shows items as pictures without names, so each entry you add has to be shown its item once. Press **Add item** on the entry, then click the item in your inventory, in the game or in External Inventory. Press **Esc** to cancel.",
+        "While you are choosing, your clicks are not sent to the game, so choosing a potion or scroll does not use it. **Forget** removes what was learned."
+      ]
+    }
+  ],
+  "options": [
+    {
+      "name": "Name offset when undetected (px)",
+      "default": "2",
+      "text": "Taller characters’ names sit higher above their feet. Map works out your height as you cross between areas; until it has, this value is used to find your feet (0–5)."
+    },
+    {
+      "name": "Show circles on hover",
+      "default": "On",
+      "text": "Draws an item’s circle while you hover over it in your inventory. Circles from Hotkeys show either way."
+    },
+    {
+      "name": "Show circle center",
+      "default": "Off",
+      "text": "Marks the point circles are measured from, in the smallest circle’s color."
+    },
+    {
+      "name": "Circle opacity (%)",
+      "default": "7.5",
+      "text": "How solid every circle is drawn. Lower values let more of the game show through."
+    }
+  ]
+}
