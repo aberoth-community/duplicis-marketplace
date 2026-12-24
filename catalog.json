@@ -2,6 +2,39 @@
   "version": 1,
   "plugins": [
     {
+      "name": "@duplicis/plugin-ally-link",
+      "id": "plugin-ally-link",
+      "section": "duplicis",
+      "closedSource": false,
+      "version": "1.0.0",
+      "displayName": "Ally Link",
+      "description": "Share your map, pings, detect readings, HP, boss kills and ally list with your alliance.",
+      "requires": [],
+      "source": "8cafa43d4afd2b958852864b84bd83c544ebb1ce72bf42af18bb968ed5e98474",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 515,
+          "sha256": "f439156c691e4612718080cd49e373060aabd2c2d4b0f5ff3b082e048074e1bc"
+        },
+        {
+          "path": "dist/guide.json",
+          "size": 8422,
+          "sha256": "3da8cc2879d53402d2c165caa84548e82e3f5ebb4c971a1d164cc96878273256"
+        },
+        {
+          "path": "dist/index.js",
+          "size": 56525,
+          "sha256": "a66830090c6a08f6f8c374d8c5d69bdd1e1f0b98453893711c36bee869992f7f"
+        },
+        {
+          "path": "package.json",
+          "size": 573,
+          "sha256": "4f58dd119b09e2058f5066816d9181f37938d845cc7a639c948c4950c79ae1a3"
+        }
+      ]
+    },
+    {
       "name": "@duplicis/plugin-auto-marker",
       "id": "plugin-auto-marker",
       "section": "duplicis",
