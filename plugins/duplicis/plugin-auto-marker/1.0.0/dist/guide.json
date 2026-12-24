@@ -1,0 +1,109 @@
+{
+  "access": ["Sidebar panel", "Uses Map for the area", "Shares camps and kills through Ally Link"],
+  "intro": [
+    "Posts a message to a Discord channel when a boss dies on your screen, so your group knows it has been killed. For example: “Tester killed **First Shaman** on white realm.”",
+    "You do not need to land the final hit; the boss only has to die where you can see it. The area is not reported; the Map plugin is only used to tell which Shaman or Master Alchemist died."
+  ],
+  "sections": [
+    {
+      "title": "Camps and recent kills",
+      "list": [
+        "The sidebar has a tab for each realm. Click a boss under **Camp Marker** to mark that you are camping it there, and click it again to stop.",
+        "**Recently Killed Bosses** lists kills on that realm from the last 24 hours and how long ago each was. Point at or click one to see who reported it.",
+        "With **Ally Link**, camps and kills are shared with your alliance. Bosses allies are camping are ringed in green; point at one to see who. A death several of you saw is listed once, with everyone’s name."
+      ]
+    },
+    {
+      "title": "Bosses covered",
+      "paragraphs": [
+        "Ratingar, Grand Shaman, Shaman, White Wolf, Ourik, Master Alchemist, Forstyll, Master Thief, Minotaur, Plague Rat, Werewolf, Lich and Skaldor."
+      ]
+    },
+    {
+      "title": "Special cases",
+      "list": [
+        "**White Wolf** is only reported in Forest, and only if it was hostile. Friendly-colored wolves are usually summons.",
+        "**Shaman** is only reported in the areas ticked under it. After a Shaman dies, a pop-up asks whether it was the First, Second, Third or one in Grand Shaman’s Lair, unless Map says you are in the lair. If you do not answer in time, it is sent as “Shaman”, or not at all if it may have been in an area you turned off.",
+        "**Master Alchemist** is recognised even while invisible. If Map is not sure which den you are in, a pop-up asks whether it was the First or the Second, the one in Deep Alchemist’s Den.",
+        "White Wolf kills are not sent if Map cannot confirm the area."
+      ]
+    },
+    {
+      "title": "Setting up Discord",
+      "paragraphs": [
+        "In your Discord channel, open **Edit Channel → Integrations → Webhooks**, create a webhook and copy its URL. Paste it into **Default Discord webhook URL**. Nothing is sent until a webhook is filled in."
+      ]
+    }
+  ],
+  "options": [
+    {
+      "name": "Show side menu",
+      "default": "On",
+      "text": "Shows the Camp Marker and recent kills menu in the sidebar. Kills are still reported while it is off."
+    },
+    {
+      "name": "Default Discord webhook URL",
+      "default": "Blank",
+      "text": "The Discord webhook kills are posted to. A URL that is not a Discord webhook shows an error and is ignored.",
+      "options": [
+        {
+          "name": "<Realm> realm webhook URL",
+          "default": "Blank",
+          "text": "One for each realm. Kills in that realm go here instead of the default. Leave blank to use the default."
+        }
+      ]
+    },
+    {
+      "name": "Include character name",
+      "default": "Off",
+      "text": "Says which of your characters saw the boss die."
+    },
+    {
+      "name": "Send realm",
+      "default": "On",
+      "text": "Says which realm the boss died in. Realm webhooks still choose where each kill is sent."
+    },
+    {
+      "name": "Notify when a kill is sent",
+      "default": "Toast",
+      "text": "How you are told a kill was posted: a pop-up toast, an in-game notification, both, or neither. Errors are always shown."
+    },
+    {
+      "name": "Report boss kills",
+      "default": "On",
+      "text": "The master switch for all reporting, including the sidebar’s list of recent kills.",
+      "options": [
+        {
+          "name": "Use shorthand names",
+          "default": "Off",
+          "text": "Sends short names instead, such as “**S1** was killed on white realm”. Each boss gets a **Shorthand name** box under its switch; an empty box shows, greyed out, what will be sent."
+        },
+        {
+          "name": "Each boss",
+          "default": "On",
+          "text": "Every boss has its own switch, with its shorthand name box and any boss-specific options below it."
+        },
+        {
+          "name": "Shaman → Orc Cave / Grand Shaman’s Lair",
+          "default": "On / Off",
+          "text": "Which areas Shaman kills are reported from."
+        },
+        {
+          "name": "Ask which Shaman",
+          "default": "On",
+          "text": "Asks whether it was the First, Second or Third Shaman, or one in Grand Shaman’s Lair. Shorthands S1, S2 and S3 are used for the answers."
+        },
+        {
+          "name": "Ask which Master Alchemist",
+          "default": "On",
+          "text": "If Map is unsure which den you are in, asks whether it was the First or the Second, the one in Deep Alchemist’s Den. Shorthands M1 and M2 are used for the answers."
+        },
+        {
+          "name": "Time to answer (seconds)",
+          "default": "10",
+          "text": "How long each of those questions stays up before the kill is sent anyway."
+        }
+      ]
+    }
+  ]
+}
