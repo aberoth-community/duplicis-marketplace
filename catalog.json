@@ -6,16 +6,16 @@
       "id": "plugin-auto-marker",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "displayName": "Auto Marker",
       "description": "Send a Discord webhook when a boss dies on your screen, with its realm and area.",
       "requires": [],
-      "source": "54a55966e1811930c6b3c82f983440c0c668fc6a6ee96d95143828d85cea3d00",
+      "source": "777b4ce87920376fa9056e21187722502db17637505e57b6ea5f9f986f962b19",
       "files": [
         {
           "path": "LICENSE",
-          "size": 26526,
-          "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+          "size": 406,
+          "sha256": "76bd8f79486bdd3fb2041fe97ea56f87b6186a86834b432ad7edfd25061495bc"
         },
         {
           "path": "dist/guide.json",
@@ -29,8 +29,8 @@
         },
         {
           "path": "package.json",
-          "size": 629,
-          "sha256": "41d1c827b23ca89113078b73596922f133a1360cd0d4b2301c0eab7a9568ffc8"
+          "size": 638,
+          "sha256": "c2c43a50ad5b86c29cadc1f6be13aa42ec61c365c41b33dc87a491283227ec8a"
         }
       ]
     }

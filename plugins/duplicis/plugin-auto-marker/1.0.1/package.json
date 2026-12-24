@@ -1,0 +1,27 @@
+{
+  "name": "@duplicis/plugin-auto-marker",
+  "version": "1.0.1",
+  "description": "Send a Discord webhook when a boss dies on your screen, with its realm and area.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aberoth-community/duplicis-auto-marker-plugin.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "duplicis": {
+    "displayName": "Auto Marker",
+    "guide": "./dist/guide.json"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "peerDependencies": {
+    "@duplicis/plugin-map": ">=1.0.0"
+  }
+}
