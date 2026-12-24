@@ -1,6 +1,6 @@
 {
   "name": "@duplicis/plugin-ephemeris",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Orb and moon predictions with advance notifications.",
   "type": "module",
   "main": "./dist/index.js",
@@ -15,7 +15,7 @@
     "LICENSE"
   ],
   "duplicis": {
-    "displayName": "ephemeris",
+    "displayName": "Ephemeris",
     "guide": "./dist/guide.json"
   },
   "engines": {

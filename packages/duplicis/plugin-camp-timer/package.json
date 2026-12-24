@@ -1,6 +1,6 @@
 {
   "name": "@duplicis/plugin-camp-timer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Count seconds while making camp and report the total when you log out.",
   "type": "module",
   "main": "./dist/index.js",
@@ -15,7 +15,7 @@
     "LICENSE"
   ],
   "duplicis": {
-    "displayName": "camp timer",
+    "displayName": "Camp Timer",
     "guide": "./dist/guide.json"
   },
   "engines": {

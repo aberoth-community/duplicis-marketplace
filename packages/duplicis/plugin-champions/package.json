@@ -1,6 +1,6 @@
 {
   "name": "@duplicis/plugin-champions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Look up player ranks on the Aberoth Champions leaderboards.",
   "type": "module",
   "main": "./dist/index.js",
@@ -15,7 +15,7 @@
     "LICENSE"
   ],
   "duplicis": {
-    "displayName": "champions",
+    "displayName": "Champions",
     "guide": "./dist/guide.json"
   },
   "engines": {

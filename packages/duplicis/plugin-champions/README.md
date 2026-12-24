@@ -2,9 +2,9 @@
 
 An external Duplicis plugin for the public Aberoth Champions leaderboards. Hold **Control**
 and right-click a player's name on the main canvas to open their details. Configure the held
-key or combination in **Settings → champions → Player details key**, using the same hotkey
+key or combination in **Settings → Champions → Player details key**, using the same hotkey
 recorder as Auto Dropper. Click the 🏆 sidebar icon to open Champions directly. Turn off
-**Settings → champions → Show sidebar icon** to hide it while keeping player-name shortcuts
+**Settings → Champions → Show sidebar icon** to hide it while keeping player-name shortcuts
 available. Its details menu also supports exact player-name and leaderboard-rank searches.
 
 Canvas lookup uses the client's shared `utils.names.isNpcName(name)` check to distinguish
@@ -55,12 +55,12 @@ school, main accounts, **Other accounts** (accounts that share a main account wi
 and **Alt accounts** when other entries list this player as their main. Names in the card are
 clickable. **Add to accounts** or **Edit account** fills the form for that player.
 
-When **Settings → champions → Show ally and enemy labels** is on (the default), a green **A** is
+When **Settings → Champions → Show ally and enemy labels** is on (the default), a green **A** is
 drawn to the left of ally names and a red **E** to the left of enemy names, including wanted
 players' names. The letter is 40% of the name's text size, sits a small gap from the name, and is aligned with the top of the name. Players with
 unknown status get no label.
 
-When **Settings → champions → Show school labels** is on (the default), the account's school of
+When **Settings → Champions → Show school labels** is on (the default), the account's school of
 magic is shown in the same column, below the letter, at the same size with a small gap between them: Div (Divination),
 Ench (Enchantment), Evo (Evocation), Nec (Necromancy), Trans (Transmutation), Conj (Conjuration),
 Abj (Abjuration) or Illu (Illusion). Each is colored like its school's spell scrolls: pale white for Divination, light grey for Evocation, green for Enchantment, red for Necromancy, purple for Transmutation, olive-yellow for Conjuration, teal for Abjuration and blue for Illusion. The letter aligns with the top of the name and the school with
