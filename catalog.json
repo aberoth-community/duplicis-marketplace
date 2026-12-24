@@ -6,11 +6,12 @@
       "id": "plugin-ally-link",
       "section": "duplicis",
       "closedSource": false,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "displayName": "Ally Link",
       "description": "Share your map, pings, detect readings, HP, boss kills and ally list with your alliance.",
+      "minClient": "1.3.0",
       "requires": [],
-      "source": "8cafa43d4afd2b958852864b84bd83c544ebb1ce72bf42af18bb968ed5e98474",
+      "source": "6983478929e5aa5dc894847c07c333eba3eaa5ec9a3f18b299a1a17cabe06676",
       "files": [
         {
           "path": "LICENSE",
@@ -29,8 +30,8 @@
         },
         {
           "path": "package.json",
-          "size": 573,
-          "sha256": "4f58dd119b09e2058f5066816d9181f37938d845cc7a639c948c4950c79ae1a3"
+          "size": 600,
+          "sha256": "f522d9716c1086bbb0196b39664d5eb177c48021cc7e7d7b360c21d805fbfcc3"
         }
       ]
     },
@@ -39,11 +40,12 @@
       "id": "plugin-auto-marker",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.1",
+      "version": "1.0.2",
       "displayName": "Auto Marker",
       "description": "Send a Discord webhook when a boss dies on your screen, with its realm and area.",
+      "minClient": "1.3.0",
       "requires": [],
-      "source": "777b4ce87920376fa9056e21187722502db17637505e57b6ea5f9f986f962b19",
+      "source": "f1029eb8e87cb1e89a803114295be1c2ead838959bc2d0835f9a0b36667b1348",
       "files": [
         {
           "path": "LICENSE",
@@ -62,8 +64,8 @@
         },
         {
           "path": "package.json",
-          "size": 638,
-          "sha256": "c2c43a50ad5b86c29cadc1f6be13aa42ec61c365c41b33dc87a491283227ec8a"
+          "size": 665,
+          "sha256": "6363ef049e8f25a2c1f5733456e31a49aae6fb99b2f0837a0aef23b46ce49949"
         }
       ]
     }
