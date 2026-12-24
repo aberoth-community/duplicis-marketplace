@@ -1,0 +1,59 @@
+{
+  "access": ["Sidebar: backpack icon", "Hotkey: I", "Reload after turning on or off"],
+  "intro": [
+    "Moves your inventory, equipment and accessories off the game screen and into a tidy sidebar panel, freeing up the play area. Clicking items in the panel works just like clicking them in the game."
+  ],
+  "sections": [
+    {
+      "title": "The panel",
+      "list": [
+        "The top row has fixed spots for your left ring, right ring, amulet, three charms and sack, followed by primary slots 1–8. Empty spots show an outline of what goes there.",
+        "Loose items are laid out in a grid below. Identical items can be stacked together; clicking a stack uses its first item.",
+        "Hold the middle mouse button and drag to rearrange items. Your order lasts for the session.",
+        "**I** opens and closes the panel. It is ignored while you are typing."
+      ]
+    }
+  ],
+  "options": [
+    {
+      "name": "Stack matching items",
+      "default": "On",
+      "text": "Groups identical loose items into one cell with a count."
+    },
+    {
+      "name": "Items per inventory row",
+      "default": "6",
+      "text": "How many loose items fit across a row (1–16). Cells resize to fit."
+    },
+    {
+      "name": "Accessory and primary slot size (%)",
+      "default": "80",
+      "text": "The size of the top equipment slots (50–150%). 100% is full size; 80% saves space."
+    },
+    {
+      "name": "Middle mouse rearrangement",
+      "default": "On",
+      "text": "Lets you drag items to new positions with the middle mouse button."
+    },
+    {
+      "name": "Fill empty spaces",
+      "default": "Off",
+      "text": "On: items always stay packed together from the top left. Off: a removed item leaves a gap until the next new item fills it."
+    },
+    {
+      "name": "Open primary containers automatically",
+      "default": "On",
+      "text": "Opens recognised closed containers in slots 1–8 so their contents show."
+    },
+    {
+      "name": "Open sack automatically",
+      "default": "On",
+      "text": "Opens a recognised closed sack automatically."
+    },
+    {
+      "name": "Toggle inventory",
+      "default": "I",
+      "text": "The hotkey that opens and closes the panel. It can be a combination."
+    }
+  ]
+}
