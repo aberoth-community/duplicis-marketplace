@@ -1,0 +1,13 @@
+{
+  "name": "duplicis-marketplace",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.15.1",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "check": "node scripts/marketplace.js check",
+    "test": "node --test scripts/marketplace.test.js"
+  }
+}

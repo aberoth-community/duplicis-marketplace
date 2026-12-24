@@ -1,0 +1,146 @@
+name: Marketplace
+
+# Pull requests are validated and built. Merges to main are also published to the `dist` branch,
+# which the Duplicis client reads.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Plugin builds run other people's code, so only `publish` may write to the repository. It runs
+# only on main, and only copies files that `assemble` already checked.
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      plugins: ${{ steps.plan.outputs.plugins }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node --test scripts/marketplace.test.js
+      - name: Get what is already published
+        run: |
+          if git ls-remote --exit-code --heads "$REPOSITORY" dist > /dev/null; then
+            git clone --quiet --depth 1 --branch dist "$REPOSITORY" published
+          fi
+        env:
+          REPOSITORY: ${{ github.server_url }}/${{ github.repository }}
+      - id: plan
+        run: node scripts/marketplace.js plan
+
+  build:
+    needs: plan
+    if: needs.plan.outputs.plugins != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        plugin: ${{ fromJSON(needs.plan.outputs.plugins) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node scripts/marketplace.js build "$PLUGIN"
+        env:
+          PLUGIN: ${{ matrix.plugin }}
+      - id: artifact
+        run: echo "name=plugin-${PLUGIN//\//--}" >> "$GITHUB_OUTPUT"
+        env:
+          PLUGIN: ${{ matrix.plugin }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.artifact.outputs.name }}
+          path: out/${{ matrix.plugin }}
+          if-no-files-found: error
+
+  assemble:
+    needs: [plan, build]
+    # `build` is skipped when only a README changed or a plugin was removed.
+    if: >-
+      !cancelled() && needs.plan.result == 'success' &&
+      (needs.build.result == 'success' || needs.build.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        if: needs.build.result == 'success'
+        with:
+          pattern: plugin-*
+          path: artifacts
+      - name: Collect the builds
+        run: |
+          shopt -s nullglob
+          for folder in artifacts/plugin-*; do
+            name="${folder#artifacts/plugin-}"
+            mkdir -p "out/${name%%--*}"
+            mv "$folder" "out/${name%%--*}/${name#*--}"
+          done
+      - name: Get what is already published
+        run: |
+          if git ls-remote --exit-code --heads "$REPOSITORY" dist > /dev/null; then
+            git clone --quiet --depth 1 --branch dist "$REPOSITORY" published
+          fi
+        env:
+          REPOSITORY: ${{ github.server_url }}/${{ github.repository }}
+      - run: node scripts/marketplace.js assemble
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site
+          if-no-files-found: error
+
+  publish:
+    needs: assemble
+    if: >-
+      !cancelled() && needs.assemble.result == 'success' &&
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: site
+      - name: Publish to the dist branch
+        run: |
+          if git ls-remote --exit-code --heads origin dist > /dev/null; then
+            git fetch --depth 1 origin dist
+            git worktree add --detach published FETCH_HEAD
+          else
+            git worktree add --detach published
+            git -C published checkout --quiet --orphan dist
+          fi
+          git -C published rm -rfq --ignore-unmatch .
+          cp -r site/. published/
+          git -C published add -A
+          if git -C published diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git -C published -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -qm "chore(): publish ${GITHUB_SHA::7}"
+          git -C published push origin HEAD:refs/heads/dist

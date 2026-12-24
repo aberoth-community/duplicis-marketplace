@@ -1,0 +1,3 @@
+# Any one of these people can approve a change. This is only enforced while the rules for main
+# have "Require review from Code Owners" turned on.
+* @ashnel3 @jvandag
