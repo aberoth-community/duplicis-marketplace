@@ -1,0 +1,81 @@
+{
+  "access": ["Sidebar: Champions icon", "Hold Ctrl and right-click a name"],
+  "intro": [
+    "Look up any player’s standing on the official Aberoth high score boards: Most Skillful (skill total), Wealthiest, Most Valiant and Most Righteous. The boards are downloaded automatically and refreshed every hour.",
+    "It also keeps your own list of allies and enemies, with their schools of magic and main accounts."
+  ],
+  "sections": [
+    {
+      "title": "Looking someone up",
+      "list": [
+        "Hold **Ctrl** and right-click a player’s name in the game to open their ranks and amounts. Players who are not on a board show **Unranked**.",
+        "Do the same on a mob’s name to see what is known about it: HP range, experience, challenge level and respawn time.",
+        "In the sidebar you can also search by exact player name or by rank. It shows when the boards were last updated."
+      ]
+    },
+    {
+      "title": "Your account list",
+      "list": [
+        "The **Accounts** section at the bottom of the sidebar lists players you have marked. For each you can record **Ally** or **Enemy**, their school of magic, and their main accounts, separated by commas.",
+        "Looking up a player shows an **Account** card with that information, other accounts that share a main, and any alts. **Add to accounts** or **Edit account** fills in the form for them.",
+        "In the game, a green **A** appears beside allies’ names and a red **E** beside enemies’, with their school below it, such as **Evo** or **Nec**.",
+        "**Export** saves your list to a file to share. **Merge file** adds someone else’s list to yours, keeping whichever value was edited most recently; nothing is deleted. **Replace from file** swaps your list for the file’s.",
+        "The list is kept separately for each profile."
+      ]
+    }
+  ],
+  "options": [
+    {
+      "name": "Player details key",
+      "default": "Ctrl",
+      "text": "The key held while right-clicking a name to look it up. It can be a combination."
+    },
+    {
+      "name": "Show sidebar icon",
+      "default": "On",
+      "text": "Shows the Champions sidebar icon. Name lookups keep working when it is hidden."
+    },
+    {
+      "name": "Show ally and enemy labels",
+      "default": "On",
+      "text": "Draws a green **A** beside allies’ names and a red **E** beside enemies’ names, from your account list."
+    },
+    {
+      "name": "Show school labels",
+      "default": "On",
+      "text": "Draws each account’s school of magic beside their name, colored like that school’s scrolls."
+    },
+    {
+      "name": "Show player skill total",
+      "default": "On",
+      "text": "Shows each player’s skill total by their name in the game. Players missing from the board show an unknown value.",
+      "options": [
+        {
+          "name": "Share skill total line",
+          "default": "On",
+          "text": "Lets the total share a row with other labels, such as damage from NPC Extras. Turn it off to give it a row of its own."
+        },
+        {
+          "name": "Skill total alignment",
+          "default": "Left",
+          "text": "The preferred side when sharing a row: Left, Right, or Default, which lets the other label choose."
+        },
+        {
+          "name": "Skill total color",
+          "default": "Lavender",
+          "text": "The color of the skill total, chosen with a color picker."
+        },
+        {
+          "name": "Player skill cache size",
+          "default": "64",
+          "text": "How many players’ totals are remembered during a session (1–4096), so they show instantly when you see them again. Lower it to use less memory."
+        },
+        {
+          "name": "Show skill total above name",
+          "default": "On",
+          "text": "Puts the total above the name instead of beside it."
+        }
+      ]
+    }
+  ]
+}

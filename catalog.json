@@ -113,12 +113,12 @@
       "id": "plugin-vault-memory",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.0",
-      "displayName": "vault memory",
+      "version": "1.0.1",
+      "displayName": "Vault Memory",
       "description": "Remember bank gold and private or guild vault inventories.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "138edfc42c8533125883d6571b334c4860466e72444300910f957754adcc900f",
+      "source": "de077602921ab44c300b256922e9544fe1ef730e7436cfdc3242e8dfbfcf8ab6",
       "files": [
         {
           "path": "LICENSE",
@@ -132,8 +132,8 @@
         },
         {
           "path": "dist/index.js",
-          "size": 58921,
-          "sha256": "7d316aa8d3035fb6f79e49922bd9ce9495592aeb70cf27414f6beca5c8f2c575"
+          "size": 59074,
+          "sha256": "01cf0e0b76d9954646804f66ce32377b0b32c5c7a7c4c075a7d6dbf02696154f"
         },
         {
           "path": "dist/vault.css",
@@ -143,7 +143,7 @@
         {
           "path": "package.json",
           "size": 581,
-          "sha256": "84362faef05663716221d21c5fbd86175577740df41ffd28f601c20f6e072839"
+          "sha256": "b4466d9c81c8379a600f4ebe8941d3713aae4a69720d9957cc6c87a3689d14e6"
         }
       ]
     },
@@ -152,12 +152,12 @@
       "id": "plugin-camp-timer",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.0",
-      "displayName": "camp timer",
+      "version": "1.0.1",
+      "displayName": "Camp Timer",
       "description": "Count seconds while making camp and report the total when you log out.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "212a88199114c4e2529ac5146f3429f3c8fc418a5f8898c699f35785bf8bc0e6",
+      "source": "2666cbbac508a9f3d04ef8221a6e39305f01298a2841e50684658185f6553748",
       "files": [
         {
           "path": "LICENSE",
@@ -171,13 +171,13 @@
         },
         {
           "path": "dist/index.js",
-          "size": 11545,
-          "sha256": "7146c3ee4f0bdcb93979a0621fe643b52b8baab3357f36866eb3001083966837"
+          "size": 11786,
+          "sha256": "ab20e360161ba4892aadff582dffa6b9e3b43f6e8a4fa7c99417bffb2282e783"
         },
         {
           "path": "package.json",
           "size": 582,
-          "sha256": "bd587a8943cd154111397b0533e69abe43eb5b8b38453fe1c307aa9fa9024df4"
+          "sha256": "59c9fe0e5257f2fbb5a31d73e865efbb2f26c92e2375cc3cc1ae2f7d3ae50158"
         }
       ]
     },
@@ -186,12 +186,12 @@
       "id": "plugin-champions",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.0",
-      "displayName": "champions",
+      "version": "1.0.1",
+      "displayName": "Champions",
       "description": "Look up player ranks on the Aberoth Champions leaderboards.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "2c9ee312f5e6edc901e73216c0b058d0fc6a8d93746470a6aef0633dfa15069c",
+      "source": "0c66fcff01bfd78bb39536fbca0b40d23f3c3cb5fc7598448dcacb3810479d27",
       "files": [
         {
           "path": "LICENSE",
@@ -210,13 +210,13 @@
         },
         {
           "path": "dist/index.js",
-          "size": 76890,
-          "sha256": "31d40f2a83f08ed69a9aa01b8a0532efac9de5e73025357e57aa89e1c7d52e12"
+          "size": 76836,
+          "sha256": "89664610f49f8f0fd839351917aaee896e3d52a08a7c6939fab086f95fd74125"
         },
         {
           "path": "package.json",
           "size": 571,
-          "sha256": "20c08d37cc229d090dee474e72ddfca87dff942b4f9aa5182a52c1b42d9e75b8"
+          "sha256": "6f1f2f77607a4e19eabef945c77ae7b9c5056ed78cb15ad2883f25f474a77489"
         }
       ]
     },
@@ -225,12 +225,12 @@
       "id": "plugin-ephemeris",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.0",
-      "displayName": "ephemeris",
+      "version": "1.0.1",
+      "displayName": "Ephemeris",
       "description": "Orb and moon predictions with advance notifications.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "933eeb06635faac30b1cdd58a37c5091f25e043931e8dc779fda3766d71eb323",
+      "source": "5248a9ffbee2dbeea76279320dd945346fdc1208768ab5dc74286058c8c8dea4",
       "files": [
         {
           "path": "LICENSE",
@@ -249,13 +249,13 @@
         },
         {
           "path": "dist/index.js",
-          "size": 126852,
-          "sha256": "e0720936034f7cf43bc33097f35dfba0f0d0ae46d5f291b5ee87e99fb76172c7"
+          "size": 127239,
+          "sha256": "c1864fe36fe9a870041e019f38f4f6cbf82e16f5c1482c9e59b781ac0ed192ac"
         },
         {
           "path": "package.json",
           "size": 561,
-          "sha256": "ec5a7c5add790e190a5d889eccee8b9d3da33c90a9e3a50dd2cfefd0c4c04509"
+          "sha256": "3b2974f1cc647bab0ab4ebcafb890eaca010955cc30a2f8164c2ec6307159abf"
         }
       ]
     },
@@ -264,12 +264,12 @@
       "id": "plugin-external-inventory",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.0",
-      "displayName": "external inventory",
+      "version": "1.0.1",
+      "displayName": "External Inventory",
       "description": "Equipment and stacked inventory in a Duplicis side window.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "94aec1d6258c6bb6ab1403edcd7eb73490c24c4e9dbbbabbc5d809446f328493",
+      "source": "420f441dbce6c16c92b9c382d683309951e16421748841c694e59e64f4183bf6",
       "files": [
         {
           "path": "LICENSE",
@@ -283,8 +283,8 @@
         },
         {
           "path": "dist/index.js",
-          "size": 77709,
-          "sha256": "1b120f5a0834da86e0ed90abc6cb03f7d0f61bcbcf23b07ae97ed72aefa56a0d"
+          "size": 78243,
+          "sha256": "ca6865293dc43c6683c4613e5ceb36bdd3346172911d6a3dbf64f26ad5a66b7e"
         },
         {
           "path": "dist/inventory.css",
@@ -294,7 +294,7 @@
         {
           "path": "package.json",
           "size": 611,
-          "sha256": "bc66754e083919009f341e2d6ef02bcd0e895acec15b49bdbb83c2b40c629acf"
+          "sha256": "26b36acc9d979618d11b734ed642072a02a3726c8ed6dc37ddef64fa5639d7c5"
         }
       ]
     }

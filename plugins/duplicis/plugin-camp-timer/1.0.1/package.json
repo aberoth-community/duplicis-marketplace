@@ -1,0 +1,25 @@
+{
+  "name": "@duplicis/plugin-camp-timer",
+  "version": "1.0.1",
+  "description": "Count seconds while making camp and report the total when you log out.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aberoth-community/duplicis-camp-timer-plugin.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "duplicis": {
+    "displayName": "Camp Timer",
+    "guide": "./dist/guide.json"
+  },
+  "engines": {
+    "duplicis": ">=1.3.0",
+    "node": ">=22"
+  }
+}
