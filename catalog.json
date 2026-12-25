@@ -6,12 +6,12 @@
       "id": "plugin-ally-link",
       "section": "duplicis",
       "closedSource": false,
-      "version": "1.0.1",
+      "version": "1.0.2",
       "displayName": "Ally Link",
       "description": "Share your map, pings, detect readings, HP, boss kills and ally list with your alliance.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "6983478929e5aa5dc894847c07c333eba3eaa5ec9a3f18b299a1a17cabe06676",
+      "source": "8bc34df2ddafff51962d93514e3406a3f8aaaa0d3f66ad82ed60703ac1fe0c84",
       "files": [
         {
           "path": "LICENSE",
@@ -25,13 +25,13 @@
         },
         {
           "path": "dist/index.js",
-          "size": 56525,
-          "sha256": "a66830090c6a08f6f8c374d8c5d69bdd1e1f0b98453893711c36bee869992f7f"
+          "size": 56545,
+          "sha256": "890e7f2b738df7f3917210a365390256abe13a817c2fcc5d08c72286ec1b8856"
         },
         {
           "path": "package.json",
           "size": 600,
-          "sha256": "f522d9716c1086bbb0196b39664d5eb177c48021cc7e7d7b360c21d805fbfcc3"
+          "sha256": "5fa3ea48898aff7f867b65f383fe9064795a62be2cafe4e8e80b4071daade6b2"
         }
       ]
     },
@@ -79,12 +79,12 @@
       "id": "plugin-auto-marker",
       "section": "duplicis",
       "closedSource": true,
-      "version": "1.0.2",
+      "version": "1.0.3",
       "displayName": "Auto Marker",
       "description": "Send a Discord webhook when a boss dies on your screen, with its realm and area.",
       "minClient": "1.3.0",
       "requires": [],
-      "source": "f1029eb8e87cb1e89a803114295be1c2ead838959bc2d0835f9a0b36667b1348",
+      "source": "f1d7ab165be7a4a2e46395f2eacddb4472f933e28c253367adb5a5430281339d",
       "files": [
         {
           "path": "LICENSE",
@@ -98,13 +98,13 @@
         },
         {
           "path": "dist/index.js",
-          "size": 60764,
-          "sha256": "6fed7347a48cb731054dd11d45904bbbba97c6b0ed7877bcb24b82ff0532b495"
+          "size": 60863,
+          "sha256": "8cec65424e75d0bf353a1d605fed64dbc37461dc7ead1db47d56725a9c267af8"
         },
         {
           "path": "package.json",
           "size": 665,
-          "sha256": "6363ef049e8f25a2c1f5733456e31a49aae6fb99b2f0837a0aef23b46ce49949"
+          "sha256": "68982a935ef363f0929dd9698b72f75f3dc0cd8b74e7c2731897499830e306a4"
         }
       ]
     },
