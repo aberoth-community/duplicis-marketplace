@@ -1,6 +1,6 @@
 {
   "name": "@duplicis/plugin-auto-marker",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Send a Discord webhook when a boss dies on your screen, with its realm and area.",
   "type": "module",
   "main": "./dist/index.js",
